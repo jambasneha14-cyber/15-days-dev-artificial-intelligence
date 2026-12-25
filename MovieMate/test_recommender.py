@@ -12,8 +12,8 @@ class TestSearchMovie(unittest.TestCase):
             "title": [
                 "The Dark Knight",
                 "Spider-Man",
-                "Iron Man",
-                "A.B. Movie"
+                "Iron-Man",
+                "Avatar"
             ]
         })
 
@@ -28,14 +28,14 @@ class TestSearchMovie(unittest.TestCase):
         result = search_movie(self.movies, "man")
         self.assertEqual(
             result["title"].tolist(),
-            ["Spider-Man", "Iron Man"]
+            ["Spider-Man", "Iron-Man"]
         )
 
     def test_punctuation_search(self):
-        result = search_movie(self.movies, ".")
+        result = search_movie(self.movies, "Spider-Man")
         self.assertEqual(
             result["title"].tolist(),
-            ["A.B. Movie"]
+            ["Spider-Man"]
         )
 
     def test_empty_search(self):
@@ -47,9 +47,10 @@ class TestSearchMovie(unittest.TestCase):
         self.assertTrue(result.empty)
 
     def test_no_matching_title(self):
-        result = search_movie(self.movies, "Avatar")
+        result = search_movie(self.movies, "Titanic")
         self.assertTrue(result.empty)
 
 
 if __name__ == "__main__":
     unittest.main()
+

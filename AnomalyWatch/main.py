@@ -1,0 +1,11 @@
+"""Run the sequence holdout experiment."""
+
+from src.data_loader import load
+from src.preprocessing import split
+from src.anomaly_detector import fit
+from src.prediction import score
+from src.evaluation import evaluate
+
+if __name__ == "__main__":
+    train, test = split(load())
+    print(evaluate(score(fit(train), test)))

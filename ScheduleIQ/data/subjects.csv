@@ -1,0 +1,25 @@
+subject_id,subject_name,department,subject_type,sessions_per_week,duration_periods
+S00,Algorithms,CSE,Theory,2,1
+S01,Databases,CSE,Theory,2,1
+S02,Networks,CSE,Theory,2,1
+S03,Systems,CSE,Theory,2,1
+S04,Logic,CSE,Theory,2,1
+S05,Programming Lab,CSE,Lab,2,2
+S10,Statistics,AI & DS,Theory,2,1
+S11,Linear Algebra,AI & DS,Theory,2,1
+S12,Learning,AI & DS,Theory,2,1
+S13,Inference,AI & DS,Theory,2,1
+S14,Data Ethics,AI & DS,Theory,2,1
+S15,Data Lab,AI & DS,Lab,2,2
+S20,Signals,ENTC,Theory,2,1
+S21,Circuits,ENTC,Theory,2,1
+S22,Antennas,ENTC,Theory,2,1
+S23,Control,ENTC,Theory,2,1
+S24,Sensors,ENTC,Theory,2,1
+S25,Electronics Lab,ENTC,Lab,2,2
+S30,Dynamics,ME,Theory,2,1
+S31,Materials,ME,Theory,2,1
+S32,Fluids,ME,Theory,2,1
+S33,Thermodynamics,ME,Theory,2,1
+S34,Design,ME,Theory,2,1
+S35,Mechanics Lab,ME,Lab,2,2

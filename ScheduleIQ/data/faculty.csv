@@ -1,0 +1,21 @@
+faculty_id,faculty_name,department,maximum_weekly_hours
+F00,Mira Verin,CSE,16
+F01,Niko Verin,CSE,16
+F02,Asha Verin,CSE,16
+F03,Dev Verin,CSE,16
+F04,Lina Verin,CSE,16
+F10,Mira Korin,AI & DS,16
+F11,Niko Korin,AI & DS,16
+F12,Asha Korin,AI & DS,16
+F13,Dev Korin,AI & DS,16
+F14,Lina Korin,AI & DS,16
+F20,Mira Meru,ENTC,16
+F21,Niko Meru,ENTC,16
+F22,Asha Meru,ENTC,16
+F23,Dev Meru,ENTC,16
+F24,Lina Meru,ENTC,16
+F30,Mira Tanor,ME,16
+F31,Niko Tanor,ME,16
+F32,Asha Tanor,ME,16
+F33,Dev Tanor,ME,16
+F34,Lina Tanor,ME,16
